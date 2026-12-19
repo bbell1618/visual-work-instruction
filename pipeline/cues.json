@@ -1,0 +1,341 @@
+{
+ "intro": {
+  "dur": 25.1333,
+  "frames": 754,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 5.952,
+    "text": "This is the acoustic dispense head. It moves liquid with sound, so nothing ever touches the sample."
+   },
+   {
+    "t0": 6.232,
+    "t1": 14.081,
+    "text": "A transducer sits under the plate. Its lens focuses a pulse of sound through water, onto the surface of the liquid in a single well."
+   },
+   {
+    "t0": 15.261,
+    "t1": 19.504,
+    "text": "The pulse throws one tiny droplet straight up, into the plate waiting above."
+   },
+   {
+    "t0": 21.284,
+    "t1": 23.827,
+    "text": "Everything in this build protects that sound path."
+   }
+  ]
+ },
+ "parts": {
+  "dur": 24.0,
+  "frames": 720,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.095,
+    "text": "Here is every part you will handle."
+   },
+   {
+    "t0": 2.775,
+    "t1": 7.868,
+    "text": "The transducer and its lens, on the carrier rod, with the coaxial cable that drives it."
+   },
+   {
+    "t0": 8.948,
+    "t1": 14.706,
+    "text": "The nozzle and base, which carry water up to the plate. And the collector, which catches what spills over."
+   },
+   {
+    "t0": 15.786,
+    "t1": 21.888,
+    "text": "The Z-stage, which sets the focus height. And the pump, the bubble trap and the tubing, which keep the water moving."
+   }
+  ]
+ },
+ "risks": {
+  "dur": 20.9333,
+  "frames": 628,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.109,
+    "text": "Three things ruin a dispense head."
+   },
+   {
+    "t0": 2.389,
+    "t1": 6.452,
+    "text": "One: a damaged lens. A scratch or a fingerprint scatters the sound."
+   },
+   {
+    "t0": 7.532,
+    "t1": 10.651,
+    "text": "Two: air. A single bubble in the water blocks the beam."
+   },
+   {
+    "t0": 11.731,
+    "t1": 15.87,
+    "text": "Three: tilt. If the transducer sits crooked, the drop misses the well."
+   },
+   {
+    "t0": 17.05,
+    "t1": 19.711,
+    "text": "Every check in this build looks for one of those three."
+   }
+  ]
+ },
+ "s1": {
+  "dur": 19.8,
+  "frames": 594,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.497,
+    "text": "Step 1. Inspect the transducer."
+   },
+   {
+    "t0": 2.777,
+    "t1": 11.127,
+    "text": "Wear your wrist strap and gloves. Look at the lens under the 10\u00d7 loupe. No scratches, no chips, no residue. Never touch the lens face."
+   },
+   {
+    "t0": 12.307,
+    "t1": 17.891,
+    "text": "Then measure capacitance. It must read between 1.10 and 1.40 nF."
+   }
+  ]
+ },
+ "s2": {
+  "dur": 17.2667,
+  "frames": 518,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.704,
+    "text": "Step 2. Seat the transducer in the carrier."
+   },
+   {
+    "t0": 2.984,
+    "t1": 6.492,
+    "text": "Wet the O-ring with DI water only. Never grease."
+   },
+   {
+    "t0": 7.272,
+    "t1": 10.744,
+    "text": "Press on the outer shoulder until it sits flat, all the way around."
+   },
+   {
+    "t0": 11.824,
+    "t1": 15.354,
+    "text": "Then torque the retaining ring to 0.60 N\u00b7m."
+   }
+  ]
+ },
+ "s3": {
+  "dur": 24.5,
+  "frames": 735,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.625,
+    "text": "Step 3. Route the coaxial cable."
+   },
+   {
+    "t0": 2.905,
+    "t1": 6.091,
+    "text": "Feed it down the carrier, with no kinks and no tight bends."
+   },
+   {
+    "t0": 7.171,
+    "t1": 13.174,
+    "text": "Tighten the SMA connector with the SMA wrench. One pull, until it breaks over. Never pliers."
+   },
+   {
+    "t0": 14.154,
+    "t1": 17.038,
+    "text": "Clip the strain relief, and leave a loop for Z travel."
+   },
+   {
+    "t0": 17.918,
+    "t1": 22.492,
+    "text": "Then measure capacitance at the free end. One reading proves the whole cable path."
+   }
+  ]
+ },
+ "s4": {
+  "dur": 26.3333,
+  "frames": 790,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 3.435,
+    "text": "Step 4. Mount the carrier on the Z-stage, and center it."
+   },
+   {
+    "t0": 4.515,
+    "t1": 8.018,
+    "text": "Tighten both clamp screws to 0.80 N\u00b7m."
+   },
+   {
+    "t0": 9.198,
+    "t1": 13.937,
+    "text": "Raise the transducer through the base. Go slowly. It must never touch the bore."
+   },
+   {
+    "t0": 15.417,
+    "t1": 24.012,
+    "text": "Seat the centering gauge on the nozzle register. Zero it, then read at four points. The readings must agree within 0.10 mm."
+   }
+  ]
+ },
+ "s5": {
+  "dur": 24.3667,
+  "frames": 731,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.537,
+    "text": "Step 5. Fit the nozzle to the base."
+   },
+   {
+    "t0": 2.817,
+    "t1": 4.563,
+    "text": "Seat the O-ring fully in its groove."
+   },
+   {
+    "t0": 5.243,
+    "t1": 9.302,
+    "text": "Lower the nozzle straight down over the transducer. Never touch the lens."
+   },
+   {
+    "t0": 10.282,
+    "t1": 19.462,
+    "text": "Tighten the four screws in a cross pattern: 1, 3, 2, 4. First pass to 0.40. Second pass to 0.80 N\u00b7m."
+   },
+   {
+    "t0": 21.142,
+    "t1": 22.966,
+    "text": "A circle pattern tilts the nozzle."
+   }
+  ]
+ },
+ "s6": {
+  "dur": 13.8667,
+  "frames": 416,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 4.494,
+    "text": "Step 6. Fit the collector. Press it down until it sits flat on the base."
+   },
+   {
+    "t0": 5.774,
+    "t1": 12.036,
+    "text": "Route the drain downhill, all the way to the reservoir. One upward loop holds water and floods the collector."
+   }
+  ]
+ },
+ "s7": {
+  "dur": 16.3333,
+  "frames": 490,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 3.652,
+    "text": "Step 7. Connect the pump, the bubble trap and the inlet."
+   },
+   {
+    "t0": 5.532,
+    "t1": 7.689,
+    "text": "The trap stands vertical, with the vent up."
+   },
+   {
+    "t0": 8.669,
+    "t1": 14.53,
+    "text": "Push each tube fully onto its barb, then tug it. A loose tube pulls air in without leaking water out."
+   }
+  ]
+ },
+ "s8": {
+  "dur": 24.5,
+  "frames": 735,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 6.425,
+    "text": "Step 8. Fill with DI water and prime slowly, until water domes at the top of the nozzle."
+   },
+   {
+    "t0": 8.305,
+    "t1": 17.877,
+    "text": "Safety glasses on. Fit the test plug. Pressurize to 30 kPa and close the valve. Let it settle for 30 seconds, then time 60 seconds."
+   },
+   {
+    "t0": 19.557,
+    "t1": 22.495,
+    "text": "The pressure must not drop by more than 1.0 kPa."
+   }
+  ]
+ },
+ "s9": {
+  "dur": 19.0333,
+  "frames": 571,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 2.365,
+    "text": "Step 9. Check flow and bubbles."
+   },
+   {
+    "t0": 3.145,
+    "t1": 10.539,
+    "text": "Flow must be between 140 and 180 mL/min. The dome stands about 2 mm above the rim."
+   },
+   {
+    "t0": 11.819,
+    "t1": 17.007,
+    "text": "Watch from the side for 60 seconds. No bubbles rising, and nothing sitting on the lens."
+   }
+  ]
+ },
+ "s10": {
+  "dur": 22.1333,
+  "frames": 664,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 1.933,
+    "text": "Step 10. Prove it works."
+   },
+   {
+    "t0": 2.213,
+    "t1": 7.721,
+    "text": "Keep your hands clear. Home the Z-stage five times. It must return within 10 \u00b5m."
+   },
+   {
+    "t0": 9.901,
+    "t1": 12.161,
+    "text": "Load the reference plate and run a survey."
+   },
+   {
+    "t0": 14.041,
+    "t1": 19.929,
+    "text": "A strong echo at the right height proves the lens, the cable, the water path and the alignment, all together."
+   }
+  ]
+ },
+ "record": {
+  "dur": 17.6333,
+  "frames": 529,
+  "cues": [
+   {
+    "t0": 0.35,
+    "t1": 9.315,
+    "text": "Every value you measured goes into the build record, with the part lots, the tool calibration numbers and your sign-off. That record travels with the instrument."
+   },
+   {
+    "t0": 10.295,
+    "t1": 15.81,
+    "text": "If any check fails, stop. Tag the unit and call your lead. Never pass a problem down the line."
+   }
+  ]
+ }
+}

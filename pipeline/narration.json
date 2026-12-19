@@ -1,0 +1,234 @@
+{
+ "intro": [
+  [
+   "This is the acoustic dispense head. It moves liquid with sound, so nothing ever touches the sample.",
+   "This is the acoustic dispense head. It moves liquid with sound, so nothing ever touches the sample."
+  ],
+  [
+   "A transducer sits under the plate. Its lens focuses a pulse of sound through water, onto the surface of the liquid in a single well.",
+   "A transducer sits under the plate. Its lens focuses a pulse of sound through water, onto the surface of the liquid in a single well."
+  ],
+  [
+   "The pulse throws one tiny droplet straight up, into the plate waiting above.",
+   "The pulse throws one tiny droplet straight up, into the plate waiting above."
+  ],
+  [
+   "Everything in this build protects that sound path.",
+   "Everything in this build protects that sound path."
+  ]
+ ],
+ "parts": [
+  [
+   "Here is every part you will handle.",
+   "Here is every part you will handle."
+  ],
+  [
+   "The transducer and its lens, on the carrier rod, with the coaxial cable that drives it.",
+   "The transducer and its lens, on the carrier rod, with the coaxial cable that drives it."
+  ],
+  [
+   "The nozzle and base, which carry water up to the plate. And the collector, which catches what spills over.",
+   "The nozzle and base, which carry water up to the plate. And the collector, which catches what spills over."
+  ],
+  [
+   "The Z stage, which sets the focus height. And the pump, the bubble trap and the tubing, which keep the water moving.",
+   "The Z-stage, which sets the focus height. And the pump, the bubble trap and the tubing, which keep the water moving."
+  ]
+ ],
+ "risks": [
+  [
+   "Three things ruin a dispense head.",
+   "Three things ruin a dispense head."
+  ],
+  [
+   "One. A damaged lens. A scratch or a fingerprint scatters the sound.",
+   "One: a damaged lens. A scratch or a fingerprint scatters the sound."
+  ],
+  [
+   "Two. Air. A single bubble in the water blocks the beam.",
+   "Two: air. A single bubble in the water blocks the beam."
+  ],
+  [
+   "Three. Tilt. If the transducer sits crooked, the drop misses the well.",
+   "Three: tilt. If the transducer sits crooked, the drop misses the well."
+  ],
+  [
+   "Every check in this build looks for one of those three.",
+   "Every check in this build looks for one of those three."
+  ]
+ ],
+ "s1": [
+  [
+   "Step one. Inspect the transducer.",
+   "Step 1. Inspect the transducer."
+  ],
+  [
+   "Wear your wrist strap and gloves. Look at the lens under the ten times loupe. No scratches, no chips, no residue. Never touch the lens face.",
+   "Wear your wrist strap and gloves. Look at the lens under the 10× loupe. No scratches, no chips, no residue. Never touch the lens face."
+  ],
+  [
+   "Then measure capacitance. It must read between one point one, and one point four nanofarads.",
+   "Then measure capacitance. It must read between 1.10 and 1.40 nF."
+  ]
+ ],
+ "s2": [
+  [
+   "Step two. Seat the transducer in the carrier.",
+   "Step 2. Seat the transducer in the carrier."
+  ],
+  [
+   "Wet the O-ring with de-ionized water only. Never grease.",
+   "Wet the O-ring with DI water only. Never grease."
+  ],
+  [
+   "Press on the outer shoulder until it sits flat, all the way around.",
+   "Press on the outer shoulder until it sits flat, all the way around."
+  ],
+  [
+   "Then torque the retaining ring to zero point six newton meters.",
+   "Then torque the retaining ring to 0.60 N·m."
+  ]
+ ],
+ "s3": [
+  [
+   "Step three. Route the coaxial cable.",
+   "Step 3. Route the coaxial cable."
+  ],
+  [
+   "Feed it down the carrier, with no kinks and no tight bends.",
+   "Feed it down the carrier, with no kinks and no tight bends."
+  ],
+  [
+   "Tighten the SMA connector with the SMA wrench. One pull, until it breaks over. Never pliers.",
+   "Tighten the SMA connector with the SMA wrench. One pull, until it breaks over. Never pliers."
+  ],
+  [
+   "Clip the strain relief, and leave a loop for Z travel.",
+   "Clip the strain relief, and leave a loop for Z travel."
+  ],
+  [
+   "Then measure capacitance at the free end. One reading proves the whole cable path.",
+   "Then measure capacitance at the free end. One reading proves the whole cable path."
+  ]
+ ],
+ "s4": [
+  [
+   "Step four. Mount the carrier on the Z stage, and center it.",
+   "Step 4. Mount the carrier on the Z-stage, and center it."
+  ],
+  [
+   "Tighten both clamp screws to zero point eight newton meters.",
+   "Tighten both clamp screws to 0.80 N·m."
+  ],
+  [
+   "Raise the transducer through the base. Go slowly. It must never touch the bore.",
+   "Raise the transducer through the base. Go slowly. It must never touch the bore."
+  ],
+  [
+   "Seat the centering gauge on the nozzle register. Zero it, then read at four points. The readings must agree within one tenth of a millimeter.",
+   "Seat the centering gauge on the nozzle register. Zero it, then read at four points. The readings must agree within 0.10 mm."
+  ]
+ ],
+ "s5": [
+  [
+   "Step five. Fit the nozzle to the base.",
+   "Step 5. Fit the nozzle to the base."
+  ],
+  [
+   "Seat the O-ring fully in its groove.",
+   "Seat the O-ring fully in its groove."
+  ],
+  [
+   "Lower the nozzle straight down over the transducer. Never touch the lens.",
+   "Lower the nozzle straight down over the transducer. Never touch the lens."
+  ],
+  [
+   "Tighten the four screws in a cross pattern. One, three, two, four. First pass, to zero point four. Second pass, to zero point eight newton meters.",
+   "Tighten the four screws in a cross pattern: 1, 3, 2, 4. First pass to 0.40. Second pass to 0.80 N·m."
+  ],
+  [
+   "A circle pattern tilts the nozzle.",
+   "A circle pattern tilts the nozzle."
+  ]
+ ],
+ "s6": [
+  [
+   "Step six. Fit the collector. Press it down until it sits flat on the base.",
+   "Step 6. Fit the collector. Press it down until it sits flat on the base."
+  ],
+  [
+   "Route the drain downhill, all the way to the reservoir. One upward loop holds water, and floods the collector.",
+   "Route the drain downhill, all the way to the reservoir. One upward loop holds water and floods the collector."
+  ]
+ ],
+ "s7": [
+  [
+   "Step seven. Connect the pump, the bubble trap and the inlet.",
+   "Step 7. Connect the pump, the bubble trap and the inlet."
+  ],
+  [
+   "The trap stands vertical, with the vent up.",
+   "The trap stands vertical, with the vent up."
+  ],
+  [
+   "Push each tube fully onto its barb, then tug it. A loose tube pulls air in, without leaking water out.",
+   "Push each tube fully onto its barb, then tug it. A loose tube pulls air in without leaking water out."
+  ]
+ ],
+ "s8": [
+  [
+   "Step eight. Fill with de-ionized water, and prime slowly, until water domes at the top of the nozzle.",
+   "Step 8. Fill with DI water and prime slowly, until water domes at the top of the nozzle."
+  ],
+  [
+   "Safety glasses on. Fit the test plug. Pressurize to thirty kilopascals, and close the valve. Let it settle for thirty seconds, then time sixty seconds.",
+   "Safety glasses on. Fit the test plug. Pressurize to 30 kPa and close the valve. Let it settle for 30 seconds, then time 60 seconds."
+  ],
+  [
+   "The pressure must not drop by more than one kilopascal.",
+   "The pressure must not drop by more than 1.0 kPa."
+  ]
+ ],
+ "s9": [
+  [
+   "Step nine. Check flow and bubbles.",
+   "Step 9. Check flow and bubbles."
+  ],
+  [
+   "Flow must be between one hundred forty, and one hundred eighty milliliters per minute. The dome stands about two millimeters above the rim.",
+   "Flow must be between 140 and 180 mL/min. The dome stands about 2 mm above the rim."
+  ],
+  [
+   "Watch from the side for sixty seconds. No bubbles rising, and nothing sitting on the lens.",
+   "Watch from the side for 60 seconds. No bubbles rising, and nothing sitting on the lens."
+  ]
+ ],
+ "s10": [
+  [
+   "Step ten. Prove it works.",
+   "Step 10. Prove it works."
+  ],
+  [
+   "Keep your hands clear. Home the Z stage five times. It must return within ten microns.",
+   "Keep your hands clear. Home the Z-stage five times. It must return within 10 µm."
+  ],
+  [
+   "Load the reference plate, and run a survey.",
+   "Load the reference plate and run a survey."
+  ],
+  [
+   "A strong echo at the right height proves the lens, the cable, the water path and the alignment, all together.",
+   "A strong echo at the right height proves the lens, the cable, the water path and the alignment, all together."
+  ]
+ ],
+ "record": [
+  [
+   "Every value you measured goes into the build record, with the part lots, the tool calibration numbers, and your sign off. That record travels with the instrument.",
+   "Every value you measured goes into the build record, with the part lots, the tool calibration numbers and your sign-off. That record travels with the instrument."
+  ],
+  [
+   "If any check fails, stop. Tag the unit and call your lead. Never pass a problem down the line.",
+   "If any check fails, stop. Tag the unit and call your lead. Never pass a problem down the line."
+  ]
+ ]
+}

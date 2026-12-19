@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <link rel="icon" href="data:," />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Dispense Head Build: Visual Work Instruction</title>
+    <meta
+      name="description"
+      content="An interactive visual work instruction for building an acoustic dispense head: a looping 3D clip with voiceover for every step, gated checks with limits, and a build record for the traveler. Representative assembly with example values."
+    />
+    <meta name="robots" content="index,follow" />
+    <link rel="stylesheet" href="./sop.css" />
+  </head>
+  <body>
+    <header id="top">
+      <div class="doc">
+        <h1>
+          Acoustic Dispense Head<span class="long"> Sub-Assembly: Build Work Instruction</span
+          ><span class="short"> build</span>
+        </h1>
+        <span class="meta mono">WI-2040-01 · Rev C · P/N 100-2040</span>
+        <span class="rep">Representative assembly, example values</span>
+        <span class="sp"></span>
+        <button id="docopen" class="docbtn">Document</button>
+        <a href="https://bbelllabs.com/work/visual-work-instruction">About this project</a>
+      </div>
+      <div class="status" id="status"></div>
+    </header>
+    <main id="main">
+      <section id="left" aria-label="Step video and pictures">
+        <div class="vwrap">
+          <video id="vid" playsinline preload="none"></video
+          ><button class="bigplay" id="bigplay" hidden><span>▶ Play with sound</span></button>
+        </div>
+        <div class="tbar"><i id="tbar"></i></div>
+        <div class="vc" id="vc"></div>
+        <div class="cap" id="cap" aria-live="off"></div>
+        <div id="lf"></div>
+      </section>
+      <section id="right"><div class="inner" id="app"></div></section>
+    </main>
+    <footer id="nav"></footer>
+    <div id="doc" hidden role="dialog" aria-label="Document control"></div>
+    <script type="module" src="./sop.js"></script>
+  </body>
+</html>
