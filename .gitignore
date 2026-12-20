@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env*
+pipeline/audio/
+pipeline/models/
+pipeline/out/
+__pycache__/

@@ -1,0 +1,154 @@
+WEBVTT
+
+00:00:00.350 --> 00:00:06.252
+This is the acoustic dispense head. It moves liquid with sound, so nothing ever touches the sample.
+
+00:00:06.232 --> 00:00:14.381
+A transducer sits under the plate. Its lens focuses a pulse of sound through water, onto the surface of the liquid in a single well.
+
+00:00:15.261 --> 00:00:19.804
+The pulse throws one tiny droplet straight up, into the plate waiting above.
+
+00:00:21.284 --> 00:00:24.127
+Everything in this build protects that sound path.
+
+00:00:25.483 --> 00:00:27.528
+Here is every part you will handle.
+
+00:00:27.908 --> 00:00:33.301
+The transducer and its lens, on the carrier rod, with the coaxial cable that drives it.
+
+00:00:34.081 --> 00:00:40.139
+The nozzle and base, which carry water up to the plate. And the collector, which catches what spills over.
+
+00:00:40.919 --> 00:00:47.321
+The Z-stage, which sets the focus height. And the pump, the bubble trap and the tubing, which keep the water moving.
+
+00:00:49.483 --> 00:00:51.542
+Three things ruin a dispense head.
+
+00:00:51.522 --> 00:00:55.885
+One: a damaged lens. A scratch or a fingerprint scatters the sound.
+
+00:00:56.665 --> 00:01:00.084
+Two: air. A single bubble in the water blocks the beam.
+
+00:01:00.864 --> 00:01:05.303
+Three: tilt. If the transducer sits crooked, the drop misses the well.
+
+00:01:06.183 --> 00:01:09.144
+Every check in this build looks for one of those three.
+
+00:01:10.417 --> 00:01:12.864
+Step 1. Inspect the transducer.
+
+00:01:12.844 --> 00:01:21.494
+Wear your wrist strap and gloves. Look at the lens under the 10× loupe. No scratches, no chips, no residue. Never touch the lens face.
+
+00:01:22.374 --> 00:01:28.258
+Then measure capacitance. It must read between 1.10 and 1.40 nF.
+
+00:01:30.217 --> 00:01:32.871
+Step 2. Seat the transducer in the carrier.
+
+00:01:32.851 --> 00:01:36.659
+Wet the O-ring with DI water only. Never grease.
+
+00:01:37.139 --> 00:01:40.911
+Press on the outer shoulder until it sits flat, all the way around.
+
+00:01:41.691 --> 00:01:45.521
+Then torque the retaining ring to 0.60 N·m.
+
+00:01:47.483 --> 00:01:50.058
+Step 3. Route the coaxial cable.
+
+00:01:50.038 --> 00:01:53.524
+Feed it down the carrier, with no kinks and no tight bends.
+
+00:01:54.304 --> 00:02:00.607
+Tighten the SMA connector with the SMA wrench. One pull, until it breaks over. Never pliers.
+
+00:02:01.287 --> 00:02:04.471
+Clip the strain relief, and leave a loop for Z travel.
+
+00:02:05.051 --> 00:02:09.925
+Then measure capacitance at the free end. One reading proves the whole cable path.
+
+00:02:11.983 --> 00:02:15.368
+Step 4. Mount the carrier on the Z-stage, and center it.
+
+00:02:16.148 --> 00:02:19.951
+Tighten both clamp screws to 0.80 N·m.
+
+00:02:20.831 --> 00:02:25.870
+Raise the transducer through the base. Go slowly. It must never touch the bore.
+
+00:02:27.050 --> 00:02:35.945
+Seat the centering gauge on the nozzle register. Zero it, then read at four points. The readings must agree within 0.10 mm.
+
+00:02:38.317 --> 00:02:40.804
+Step 5. Fit the nozzle to the base.
+
+00:02:40.784 --> 00:02:42.830
+Seat the O-ring fully in its groove.
+
+00:02:43.210 --> 00:02:47.569
+Lower the nozzle straight down over the transducer. Never touch the lens.
+
+00:02:48.249 --> 00:02:57.729
+Tighten the four screws in a cross pattern: 1, 3, 2, 4. First pass to 0.40. Second pass to 0.80 N·m.
+
+00:02:59.109 --> 00:03:01.233
+A circle pattern tilts the nozzle.
+
+00:03:02.683 --> 00:03:07.127
+Step 6. Fit the collector. Press it down until it sits flat on the base.
+
+00:03:08.107 --> 00:03:14.669
+Route the drain downhill, all the way to the reservoir. One upward loop holds water and floods the collector.
+
+00:03:16.550 --> 00:03:20.152
+Step 7. Connect the pump, the bubble trap and the inlet.
+
+00:03:21.732 --> 00:03:24.189
+The trap stands vertical, with the vent up.
+
+00:03:24.869 --> 00:03:31.030
+Push each tube fully onto its barb, then tug it. A loose tube pulls air in without leaking water out.
+
+00:03:32.883 --> 00:03:39.258
+Step 8. Fill with DI water and prime slowly, until water domes at the top of the nozzle.
+
+00:03:40.838 --> 00:03:50.710
+Safety glasses on. Fit the test plug. Pressurize to 30 kPa and close the valve. Let it settle for 30 seconds, then time 60 seconds.
+
+00:03:52.090 --> 00:03:55.328
+The pressure must not drop by more than 1.0 kPa.
+
+00:03:57.383 --> 00:03:59.698
+Step 9. Check flow and bubbles.
+
+00:04:00.178 --> 00:04:07.872
+Flow must be between 140 and 180 mL/min. The dome stands about 2 mm above the rim.
+
+00:04:08.852 --> 00:04:14.340
+Watch from the side for 60 seconds. No bubbles rising, and nothing sitting on the lens.
+
+00:04:16.417 --> 00:04:18.300
+Step 10. Prove it works.
+
+00:04:18.280 --> 00:04:24.088
+Keep your hands clear. Home the Z-stage five times. It must return within 10 µm.
+
+00:04:25.968 --> 00:04:28.528
+Load the reference plate and run a survey.
+
+00:04:30.108 --> 00:04:36.296
+A strong echo at the right height proves the lens, the cable, the water path and the alignment, all together.
+
+00:04:38.550 --> 00:04:47.815
+Every value you measured goes into the build record, with the part lots, the tool calibration numbers and your sign-off. That record travels with the instrument.
+
+00:04:48.495 --> 00:04:54.310
+If any check fails, stop. Tag the unit and call your lead. Never pass a problem down the line.

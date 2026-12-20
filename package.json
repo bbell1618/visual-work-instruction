@@ -1,0 +1,18 @@
+{
+  "name": "visual-work-instruction",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build --base=./",
+    "preview": "vite preview",
+    "test": "node test/sop.cjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/hanken-grotesk": "^5.3.1",
+    "@fontsource-variable/jetbrains-mono": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "playwright": "^1.66.1",
+    "three": "0.171.0",
+    "vite": "^8.4.4"
+  }
+}
